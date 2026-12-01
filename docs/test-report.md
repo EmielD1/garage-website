@@ -1,5 +1,7 @@
 # Test report
 
+Written by: Leon
+
 What you learned by watching people use your site. It is read by whoever decides whether the site can
 go live, and later by whoever improves it.
 
@@ -35,13 +37,13 @@ library. Date of the test: 6 May 2026.
 
 </td></tr></table>
 
-- **Task:** TODO: the exact words you read to the person
-- **Who took part:** TODO: no name; say what they had seen of the site before
-- **Success:** TODO: what counts as success for the task
-- **Version of the site:** TODO:
-- **Device and browser:** TODO:
-- **Place:** TODO:
-- **Date of the test:** TODO: day, month and year
+- **Task:** "Book an appointment to have your car serviced."
+- **Who took part:** A family member, who had never seen our site before.
+- **Success:** He books a time slot without help and sees the confirmation that the booking is saved.
+- **Version of the site:** The live site, garage-website-seven.vercel.app
+- **Device and browser:** His own laptop, with Chrome.
+- **Place:** At home.
+- **Date of the test:** 1 December 2026
 
 ## What we saw
 
@@ -59,7 +61,7 @@ would ask; we watched one person.
 
 | # | Behaviour (what you saw) | Interpretation (what you think it means) | Uncertainty (what you are not sure of) |
 | --- | --- | --- | --- |
-| 1 | TODO: | TODO: | TODO: |
+| 1 | He completed the booking. While he filled in the form, he said he did not know what "Mileage" meant. | "Mileage" is not a familiar word for every car owner. | We watched one person; we do not know whether others would stop at this word. The field is optional, so he could leave it empty. |
 
 ## What we changed, and the retest
 
@@ -79,10 +81,11 @@ and a child without asking.
 
 </td></tr></table>
 
-- **Finding:** TODO: the number of the finding in the table above
-- **Fixed or not fixed:** TODO: with the reason
-- **What we changed:** TODO:
-- **Pull request:** TODO: its number after a #
+- **Finding:** 1
+- **Fixed or not fixed:** Fixed, because the field is in the booking form of our primary task and the change is small.
+- **What we changed:** The label "Mileage of your car in km" now says "How many kilometres has your car driven? (optional, you see it on the dashboard)".
+- **Pull request:** #14
+- **Retest:** Planned before the final hand-in.
 
 ## The release check
 
@@ -99,9 +102,9 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 
 </td></tr></table>
 
-- **Device and browser:** TODO:
-- **What we found with the keyboard only, and at phone width:** TODO:
-- **Our decision:** TODO: release, release with a named follow-up, or hold
+- **Device and browser:** Not run yet
+- **What we found with the keyboard only, and at phone width:** Not run yet
+- **Our decision:** Not run yet
 
 ## Not tested yet
 
@@ -116,4 +119,5 @@ because of it. One or two rows are enough.
 
 | Not tested | What could go wrong because of it |
 | --- | --- |
-| TODO: | TODO: |
+| The second task: finding the services for your car | We do not know yet whether people understand the car types and find the right service. |
+| The keyboard only, and phone width | A user without a mouse or on a small screen may not reach the booking button. |
