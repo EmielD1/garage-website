@@ -8,6 +8,7 @@ import * as migration_20261128_104944_remove_example from './20261128_104944_rem
 import * as migration_20261201_140222_service_price from './20261201_140222_service_price';
 import * as migration_20261201_152114_car_types from './20261201_152114_car_types';
 import * as migration_20261201_162059_service_car_types from './20261201_162059_service_car_types';
+import * as migration_20261201_173349_booking_mileage from './20261201_173349_booking_mileage';
 
 export const migrations = [
   {
@@ -58,6 +59,11 @@ export const migrations = [
   {
     up: migration_20261201_162059_service_car_types.up,
     down: migration_20261201_162059_service_car_types.down,
-    name: '20261201_162059_service_car_types'
+    name: '20261201_162059_service_car_types',
+  },
+  {
+    up: migration_20261201_173349_booking_mileage.up,
+    down: migration_20261201_173349_booking_mileage.down,
+    name: '20261201_173349_booking_mileage'
   },
 ];
