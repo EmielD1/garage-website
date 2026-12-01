@@ -18,7 +18,7 @@ import { allowRequest, BOOKING_LIMIT, isTrapFilled } from './guards'
 
 // The fields a user fills in, as text. On any failure they go back to the form, so nothing is lost.
 // repairs: the ids of the repairs the user ticked (W6's repair choice); empty until W6.
-export type BookingValues = { timeSlot: string; name: string; email: string; note: string; repairs?: string[] }
+export type BookingValues = { timeSlot: string; name: string; email: string; note: string; mileage?: string; repairs?: string[] }
 export type BookingField = Exclude<keyof BookingValues, 'repairs'>
 
 export type BookingResult =
@@ -72,6 +72,7 @@ function readValues(formData: FormData): BookingValues {
     name: read(formData, 'name'),
     email: read(formData, 'email'),
     note: read(formData, 'note'),
+        ...(formData.has('mileage') ? { mileage: read(formData, 'mileage') } : {}),
     repairs: formData.getAll('repairs').map(String).filter((id) => /^\d+$/.test(id)),
   }
 }
@@ -120,7 +121,11 @@ async function check(values: BookingValues, clinicSlug: string, { payload, now }
     errors.email = EMAIL_MESSAGE
   }
 
-  if (values.note.length > 500) errors.note = 'The note can be at most 500 characters long.'
+  if (values.note.length > 500) errors.note = 'The note can be at most 500 characters long.'  
+  if (values.mileage) {
+    const km = Number(values.mileage)
+    if (!Number.isInteger(km) || km < 0 || km > 1000000) errors.mileage = 'Enter a whole number from 0 to 1000000, or leave it empty.'
+  }
 
   return errors
 }
@@ -208,6 +213,7 @@ async function checkAndSave(formData: FormData, context: BookingContext): Promis
         name: values.name,
         email: values.email,
         note: values.note || undefined,
+                mileage: values.mileage ? Number(values.mileage) : undefined,
         requestId,
         // The logged-in member, never anything the form sends: only with the members' area on.
         member: membersAreaOn() ? context.member : undefined,

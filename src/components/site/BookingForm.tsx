@@ -136,6 +136,13 @@ export function BookingForm(props: BookingFormProps) {
           <Input id="email" name="email" type="email" autoComplete="email" required defaultValue={values.email} className="scroll-mt-16" {...problem('email')} />
           {errors.email && <FieldError id="email-error">{errors.email}</FieldError>}
         </div>
+                <div className="grid gap-2">
+          <Label htmlFor="mileage">
+            Mileage of your car in km <span className="font-normal text-ink-soft">(optional)</span>
+          </Label>
+          <Input id="mileage" name="mileage" type="number" inputMode="numeric" min={0} max={1000000} defaultValue={values.mileage} className="scroll-mt-16" {...problem('mileage')} />
+          {errors.mileage && <FieldError id="mileage-error">{errors.mileage}</FieldError>}
+        </div>
 
         <div className="grid gap-2">
           <Label htmlFor="note">
