@@ -264,6 +264,10 @@ export interface Clinic {
    * If your course gave you a personal code for warm-up 4, put it in this summary.
    */
   summary: string;
+  /**
+   * Price from, in euro.
+   */
+  price?: number | null;
   timeSlots?: {
     docs?: (number | TimeSlot)[];
     hasNextPage?: boolean;
@@ -531,6 +535,7 @@ export interface ClinicsSelect<T extends boolean = true> {
   startTime?: T;
   endTime?: T;
   summary?: T;
+  price?: T;
   timeSlots?: T;
   updatedAt?: T;
   createdAt?: T;
