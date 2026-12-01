@@ -69,17 +69,18 @@ event's page lists its speakers, and each speaker's page lists their events.
 
 | Collection | Its fields |
 | --- | --- |
-| TODO: | TODO: |
-| TODO: | TODO: |
-| TODO: | TODO: |
-| TODO: | TODO: |
+| Services | name, slug, day, start time, end time, summary, price from, car types |
+| Time slots | service, starts at, places, label |
+| Bookings | time slot, name, e-mail address, note |
+| Car types | name, slug, description |
 
 | Relation between | One-to-many or many-to-many |
 | --- | --- |
-| TODO: two collections | TODO: |
-| TODO: two collections | TODO: |
+| Services and time slots | one-to-many: each time slot belongs to one service |
+| Time slots and bookings | one-to-many: each booking is for one time slot |
+| Services and car types | many-to-many |
 
-- **Our many-to-many:** TODO: the two collections, and the page that shows it from each side
+- **Our many-to-many:** Services and car types. A service's page (/services/oil-change) lists its car types, and each car type's page (/car-types/petrol) lists its services.
 - **Our drawing:** TODO: the line that shows the picture
 
 ## Sitemap
