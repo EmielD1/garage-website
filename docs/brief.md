@@ -54,7 +54,7 @@ count them at two events.
 | Kind of user | What they come to do | What they have when it is done |
 | --- | --- | --- |
 | Car owner | Book an appointment for car maintenance or repairs. | An appointment booking and confirmation.|
-| Car owner | Find the appropriate service for their car problem. | Information about the relevant service and what the garage offers.  |
+| Car owner | Find out which services the garage offers for their car. | The services for their type of car, with the price of each. |
 
 | Comparable site (its address) | Date we looked | One thing we learned from it |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ tells the library how many people are coming.
    - **Type:** Transactional
    - **Outcome:** The customer successfully books an available time slot and receives confirmation.
    - **When it fails:** The customer cannot reserve an appointment online and must contact the garage another way.
-2. **Task 2:** A customer finds the appropriate service for their car problem.
+2. **Task 2:** A customer finds out which services the garage offers for their car.
    - **Type:** Informational
    - **Outcome:** The customer understands which services the garage offers and which service may be relevant to their problem.
    - **When it fails:** The customer cannot easily find the information they need and may contact the garage directly.
