@@ -48,9 +48,10 @@
   --color-focus: #0d51d7;
   --color-blue-tint: #eaf0fd;
 
-  --color-mint: #33dfc8;
-  --color-mint-tint: #b5ebe4;
-  --color-mint-wash: #e4fbf8;
+    /* Garage orange instead of the starter's mint: the colour of warning lights and workshop signs. */
+  --color-mint: #ff8a00;
+  --color-mint-tint: #ffd199;
+  --color-mint-wash: #fff3e5;
   --color-purple: #705bfe;
   --color-purple-tint: #ccc2ff;
   --color-purple-wash: #f1eeff;
