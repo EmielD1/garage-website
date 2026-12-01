@@ -2,6 +2,8 @@ For teams; a learner working alone can delete this file.
 
 # Content and structure
 
+Written by: Leon
+
 What content your site holds and how it is organised. It is read by everyone who adds a page or a
 field, so the site keeps one structure.
 
@@ -42,8 +44,9 @@ list and each event's page. Status: checked.
 
 | Content | User question | Source | Kept up to date by (a role) | Pages | Status |
 | --- | --- | --- | --- | --- | --- |
-| TODO: | TODO: | TODO: | TODO: | TODO: | TODO: to write, written or checked |
-| TODO: | TODO: | TODO: | TODO: | TODO: | TODO: |
+| Services: name, price, day and hours, summary | Which services does the garage offer, and what do they cost? | The garage's price list | The garage owner, in /admin | Services, each service's page, each car type's page | written |
+| Time slots and places left | When can I bring my car? | The garage's planning | The garage owner, in /admin | Each service's page | written |
+| Car types | Which services are for my car? | The services the garage offers per type of engine | The garage owner, in /admin | Each service's page, each car type's page | written |
 
 ## Content model
 
@@ -71,7 +74,7 @@ event's page lists its speakers, and each speaker's page lists their events.
 | --- | --- |
 | Services | name, slug, day, start time, end time, summary, price from, car types |
 | Time slots | service, starts at, places, label |
-| Bookings | time slot, name, e-mail address, note |
+| Bookings | time slot, name, e-mail address, note, mileage |
 | Car types | name, slug, description |
 
 | Relation between | One-to-many or many-to-many |
@@ -81,7 +84,7 @@ event's page lists its speakers, and each speaker's page lists their events.
 | Services and car types | many-to-many |
 
 - **Our many-to-many:** Services and car types. A service's page (/services/oil-change) lists its car types, and each car type's page (/car-types/petrol) lists its services.
-- **Our drawing:** TODO: the line that shows the picture
+- **Our drawing:** ![Our content model](content-model.png)
 
 ## Sitemap
 
@@ -99,14 +102,18 @@ event's page (`/events/<slug>`), which shows the seats left and the reservation 
 
 | Page | Address | Its job | Leads to |
 | --- | --- | --- | --- |
-| TODO: | TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: | TODO: |
+| Home | / | Introduces the garage and leads to the services | Services, About, Contact |
+| Services | /services | Lists every service with a link to book it | Each service's page |
+| A service's page | /services/<slug> | Shows the price, the car types and the booking form | Each car type's page, the confirmation page |
+| A car type's page | /car-types/<slug> | Lists every service for that car type | Each service's page |
+| About | /about | Tells who runs the garage | Home |
+| Contact | /contact | Tells how to reach the garage | Home |
 
 | Page that does not count | Address |
 | --- | --- |
-| The confirmation page | TODO: |
-| The privacy page | TODO: |
-| The not-found page | TODO: what a user sees at an address that does not exist |
+| The confirmation page | /services/<slug>/booked |
+| The privacy page | /privacy |
+| The not-found page | Any address that does not exist, for example /clinics: "We could not find that page", with links to the home page and to our services. |
 
 ## Navigation labels
 
@@ -120,8 +127,8 @@ users use, and give your reason where a choice was not obvious.
 
 </td></tr></table>
 
-- **The words in our main menu:** TODO: in the order they appear
-- **Why users will understand these words:** TODO:
+- **The words in our main menu:** "Home", "Services", "About", "Contact"
+- **Why users will understand these words:** Car owners know these words from other garage sites, such as the two in our brief. We chose "Services" because customers look for what the garage can do for their car.
 
 ## Each user task, step by step
 
@@ -141,14 +148,17 @@ steps on the live site without asking you.
 
 </td></tr></table>
 
-**Task 1:** TODO: the name of your primary task
+**Task 1:** A customer books an appointment to have their car serviced.
 
-1. TODO: the page, what the user does, and what they see next
-2. TODO: the next step
-3. TODO: the last step, which is the outcome of the task
+1. On the home page, the user chooses "Services" in the menu.
+2. The Services page lists every service. Under "Oil change", the user chooses "Book a time slot".
+3. The service's page shows the price, the car types and the form "Book a time slot". Under "Choose a time", the user chooses a time.
+4. The user fills in a name, an e-mail address and, if they want, how many kilometres their car has driven, and chooses **Book this slot**.
+5. The page "Booking saved" shows "Your booking", with the service and the time.
 
-**Task 2:** TODO: the name of your second task
+**Task 2:** A customer finds out which services the garage offers for their car.
 
-1. TODO: the page, what the user does, and what they see next
-2. TODO: the next step
-3. TODO: the last step, which is the outcome of the task
+1. On the home page, the user chooses "Services" in the menu.
+2. The Services page lists every service. The user opens "Oil change".
+3. The service's page shows "Price from €60" and, under "Car types", the car types it is for. The user chooses their own car type, for example "Petrol".
+4. The car type's page shows "Services for Petrol", with every service for petrol cars. The user now knows which services the garage offers for their car.
