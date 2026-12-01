@@ -6,6 +6,7 @@ import * as migration_20261004_205526_booking_request_id from './20261004_205526
 import * as migration_20261004_222941_members_area from './20261004_222941_members_area';
 import * as migration_20261128_104944_remove_example from './20261128_104944_remove_example';
 import * as migration_20261201_140222_service_price from './20261201_140222_service_price';
+import * as migration_20261201_152114_car_types from './20261201_152114_car_types';
 
 export const migrations = [
   {
@@ -46,6 +47,11 @@ export const migrations = [
   {
     up: migration_20261201_140222_service_price.up,
     down: migration_20261201_140222_service_price.down,
-    name: '20261201_140222_service_price'
+    name: '20261201_140222_service_price',
+  },
+  {
+    up: migration_20261201_152114_car_types.up,
+    down: migration_20261201_152114_car_types.down,
+    name: '20261201_152114_car_types'
   },
 ];
