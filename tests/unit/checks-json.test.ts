@@ -14,7 +14,7 @@ describe('checks/checks.json', () => {
     const paths = pages.map((page) => page.path)
     // The example's workshop pages only while the site has them (tests/setup/example.ts).
     const workshopPages = EXAMPLE.workshopPages ? ['/workshops', '/workshops/adjust-your-brakes', '/topics/brakes-and-gears'] : []
-    for (const path of ['/', ...workshopPages, '/clinics', '/clinics/{test-clinic}', '/about', '/privacy']) {
+    for (const path of ['/', ...workshopPages, '/services', '/services/{test-clinic}', '/about', '/privacy']) {
       expect(paths).toContain(path)
     }
     expect(paths.every((path) => path.startsWith('/'))).toBe(true)
@@ -23,13 +23,13 @@ describe('checks/checks.json', () => {
   it('checks every page for one h1, its landmarks and alt text; the clinic for labels and the practice-project notice', () => {
     const everyPage = JSON.stringify(file.everyPage)
     for (const selector of ['"h1"', 'body > header', 'main', 'body > footer', 'img:not([alt])']) expect(everyPage).toContain(selector)
-    const clinic = JSON.stringify(pages.find((page) => page.path === '/clinics/{test-clinic}'))
+    const clinic = JSON.stringify(pages.find((page) => page.path === '/services/{test-clinic}'))
     for (const field of ['name', 'email', 'note']) expect(clinic).toContain(`label[for=\\"${field}\\"]`)
     expect(clinic).toContain('This is a practice project: use made-up details; no one will contact you.')
   })
 
   it('runs through the evaluator: a page that answers every step right passes, one that does not fails with its fix', async () => {
-    const page = pages.find((candidate) => candidate.path === '/clinics/{test-clinic}')!
+    const page = pages.find((candidate) => candidate.path === '/services/{test-clinic}')!
     // A stand-in page that answers each step the way a good page does.
     const good = (): CheckDriver => ({
       begin: async () => {},
