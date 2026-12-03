@@ -1,4 +1,5 @@
 For teams; a learner working alone can delete this file.
+Written by Emiel
 
 # Team agreement
 
