@@ -1,8 +1,9 @@
 # Requirements
+Written by Emiel, updated by Leon
 
 What the site must do, written so that someone else can check it. Each requirement expresses a need of
 your users, and has a check that passes or fails on the live site. Add a row per requirement.
-Written by Emiel, updated by Leon
+
 **How to fill in this file**
 
 - Write your own text in the lines and tables under each grey box.
