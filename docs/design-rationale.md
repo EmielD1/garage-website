@@ -2,6 +2,8 @@ For teams; a learner working alone can delete this file.
 
 # Design rationale
 
+Written by: Leon
+
 Why your site looks and behaves the way it does. It is read by whoever changes the design later, so
 they know what each choice protects.
 
@@ -34,8 +36,8 @@ on the event's page, under the seats left, so that the user sees both at once.
 
 </td></tr></table>
 
-- **Our sketches:** TODO: the lines that show your pictures, or links to them
-- **What we changed between them:** TODO:
+- **Our sketches:** ![Service page sketched at phone width](sketch-service-phone.png) ![Service page sketched at laptop width](sketch-service-laptop.png)
+- **What we changed between them:** These two wireframes were drawn with AI after the page was built; we did not sketch before building. Between phone and laptop, the "At a glance" box with the price moves: on a phone it comes first, above "About this service", and on a laptop it stays on the right, next to the booking form.
 
 ## Palette and type
 
@@ -53,15 +55,22 @@ Contrast Checker. We chose a warm background because the library's own posters u
 
 | Colour (its name and value) | What it is used for |
 | --- | --- |
-| TODO: | TODO: |
-| TODO: | TODO: |
+| Garage orange, `--color-mint: #ff8a00` (tint `#ffd199`, wash `#fff3e5`; the variable keeps the starter's name) | The signature colour: offsets behind framed items, the current menu item, the light orange box at the top of the home page |
+| Navy, `--color-ink: #001c54` | All text, frames and the main buttons |
+| Grey blue, `--color-ink-soft: #46597a` | Hints such as "(optional)" |
+| Link blue, `--color-link: #0d51d7` | Links and the keyboard focus ring |
+| White, `--color-canvas: #ffffff` | The page background |
 
 | Text colour | Background colour | Contrast ratio | Measured with |
 | --- | --- | --- | --- |
-| TODO: | TODO: | TODO: | TODO: |
+| Navy #001c54 | White #ffffff | 16.23:1 | The WCAG 2 contrast formula |
+| Grey blue #46597a | White #ffffff | 7.07:1 | The WCAG 2 contrast formula |
+| Link blue #0d51d7 | White #ffffff | 6.61:1 | The WCAG 2 contrast formula |
+| Navy #001c54 | Light orange #fff3e5 | 14.84:1 | The WCAG 2 contrast formula |
+| Grey blue #46597a | Light orange #fff3e5 | 6.47:1 | The WCAG 2 contrast formula |
 
-- **Our fonts and sizes:** TODO:
-- **Why these colours and fonts fit our users:** TODO:
+- **Our fonts and sizes:** Hanken Grotesk for headings and body text: large bold headings for page titles, and normal-size text for the forms and the service details.
+- **Why these colours and fonts fit our users:** Orange is the colour of warning lights on a dashboard and of workshop signs, so car owners link it to car service. Navy on white keeps every text easy to read, also for older car owners. Hanken Grotesk is a plain, clear font that reads well on a phone.
 
 ## Layout at phone and laptop width
 
@@ -77,8 +86,8 @@ laptop, the cards are three in a row and the filters stay visible on the left.
 
 | Page | On a phone (390 px wide) | On a laptop (1100 px wide) |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| A service's page | One column: the title, then "At a glance" with the price, then "About this service" with the car types, then the booking form. | "About this service" and the booking form on the left; "At a glance" with the price stays on the right. |
+| A car type's page | One column: the title, the description and the list of services. | The same single column, with more space on the left and right. |
 
 ## The principles we applied
 
@@ -102,9 +111,9 @@ events list and on each event's page.
 
 | Principle | What we did | Where it shows on our site |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| Visibility of system status | The button says "Saving your booking…" while the booking is sent, and each time shows how many places are left. | The booking form on each service's page |
+| Error prevention | Only times that have not started yet can be chosen, and the kilometres field only takes a whole number from 0 to 1000000. | The booking form on each service's page |
+| Signifiers | Buttons are navy blocks with white text, links are underlined, and every error is written in words, never shown by colour alone. | Every page, and the booking form |
 
 ## Forms and feedback
 
@@ -125,17 +134,17 @@ event is full, the event now shows "Full", and the name and e-mail address stay 
 
 </td></tr></table>
 
-**Form:** TODO: the name of the form, and the page it is on
+**Form:** The booking form, on each service's page (/services/<slug>)
 
 | State | What the user sees |
 | --- | --- |
-| Empty | TODO: |
-| Pending | TODO: |
-| Invalid | TODO: |
-| Full | TODO: |
-| Failed | TODO: |
-| Repeated | TODO: |
-| Saved | TODO: |
+| Empty | Name and e-mail address are marked "(required)", the kilometres and the note "(optional)". The times to choose from are listed under "Choose a time". |
+| Pending | The button says "Saving your booking…" and cannot be pressed again until the answer is back. |
+| Invalid | "Your booking was not saved. Check the field marked below." Each wrong field shows its own message, for example "Enter your e-mail address.", and what the user typed stays in the form. |
+| Full | "This slot is full. Choose another time." What the user typed stays in the form. |
+| Failed | "We could not reach the server, so we cannot say whether your booking was saved.", with the advice to press "Book this slot" again: the user will not be booked twice. |
+| Repeated | The same form cannot save twice: "This form already saved a booking. Reload the page to make another booking." |
+| Saved | The page "Booking saved" shows "Your booking", with the service and the time. |
 
 ## What makes it our own
 
@@ -149,5 +158,5 @@ first. We kept the starter's form layout, because most of our users reserve on a
 
 </td></tr></table>
 
-- **What differs from the starter:** TODO: layout, fonts, images, words
-- **What we kept from the starter, and why it fits our users:** TODO:
+- **What differs from the starter:** The signature colour is garage orange (#ff8a00) instead of the starter's mint, so the top of the home page, the offsets behind framed items and the current menu item are orange. The header shows a car instead of a bicycle. All words speak of a garage, services and cars, and each service shows its price and the car types it is for.
+- **What we kept from the starter, and why it fits our users:** We kept the font Hanken Grotesk, navy text on white, and the order of the service page: first what the service is, then the booking form. The text stays easy to read (16.23:1), and car owners often book quickly on a phone, so a short form in one column fits them.

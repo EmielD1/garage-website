@@ -1,8 +1,9 @@
 # Requirements
+Written by Emiel, updated by Leon
 
 What the site must do, written so that someone else can check it. Each requirement expresses a need of
 your users, and has a check that passes or fails on the live site. Add a row per requirement.
-Written by Emiel
+
 **How to fill in this file**
 
 - Write your own text in the lines and tables under each grey box.
@@ -44,8 +45,8 @@ is saved.
 
 | Id | Requirement | Serves | Check | Result |
 | --- | --- | --- | --- | --- |
-| R1 | A car owner can book an available appointment for car maintenance or repairs by providing their name and e-mail address. | Customers want to make an appointment easily, so that they know when they can bring their car to the garage. | The website provides an appointment booking form. | not yet: to be tested on the live site |
-| R2 | A car owner can find information about the maintenance and repair services offered by the garage. | Customers want to understand which services are available before contacting the garage. |The website provides information about the garage and its services. | not yet: to be tested on the live site|
-| R3 | A visitor can navigate the website and read its content using a keyboard. | Visitors who cannot or do not use a mouse need to access the website. | Open the live site and use only the Tab and Enter keys to navigate the main pages and links. The focus must be visible and the links must work. | not yet: to be tested on the live site |
-| R4 | A customer can submit an appointment booking without providing real personal information. | The project uses test data only and must protect users' privacy. | Open the booking form, enter made-up names and e-mail addresses, and submit a booking successfully. | not yet: to be tested on the live site |
-| R5 | A visitor can navigate to the main sections of the website using the navigation menu. | Visitors want to find the information they need easily.| 	The navigation menu displays links to Home, Services, About and Contact. | Passed, all four links are visible in the navigation menu. |
+| R1 | A car owner can book an available appointment for car maintenance or repairs by providing their name and e-mail address. | Customers want to make an appointment easily, so that they know when they can bring their car to the garage. | On /services, open "Oil change", choose a time, fill in a made-up name and e-mail address and choose "Book this slot": the page "Booking saved" shows the booking, and it is listed in /admin under Bookings. | passed on 1 December 2026 |
+| R2 | A car owner can find out which services the garage offers for their type of car, and what each costs. | Customers want to know which services fit their car before they book. | On /services/oil-change, the section "Car types" links to each car type; on /car-types/petrol, every service for petrol cars is listed; each service's page shows "Price from". | passed on 1 December 2026 |
+| R3 | A visitor can navigate the website and read its content using a keyboard. | Visitors who cannot or do not use a mouse need to access the website. | Open the live site and use only the Tab and Enter keys to navigate the main pages and links. The focus must be visible and the links must work. | not yet: planned before the final hand-in |
+| R4 | A customer can submit an appointment booking without providing real personal information. | The project uses test data only and must protect users' privacy. | Open the booking form, enter made-up names and e-mail addresses, and submit a booking successfully. | passed on 1 December 2026 |
+| R5 | A visitor can navigate to the main sections of the website using the navigation menu. | Visitors want to find the information they need easily.| The navigation menu displays links to Home, Services, About and Contact. | Passed, all four links are visible in the navigation menu. |

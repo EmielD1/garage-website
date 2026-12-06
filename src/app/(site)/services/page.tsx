@@ -1,3 +1,6 @@
+// The repair clinic's list page, where the menu's "Services" link goes. It lists every clinic
+// with a link to its own page. Until an editor adds a clinic in /admin, it says so honestly and
+// explains what the clinic will be, instead of showing an empty page.
 import type { Metadata } from 'next'
 import { getPayload } from 'payload'
 import { ButtonLink } from '@/components/site/ButtonLink'

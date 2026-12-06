@@ -138,7 +138,7 @@ export function BookingForm(props: BookingFormProps) {
         </div>
                 <div className="grid gap-2">
           <Label htmlFor="mileage">
-            Mileage of your car in km <span className="font-normal text-ink-soft">(optional)</span>
+                        How many kilometres has your car driven? <span className="font-normal text-ink-soft">(optional, you see it on the dashboard)</span>
           </Label>
           <Input id="mileage" name="mileage" type="number" inputMode="numeric" min={0} max={1000000} defaultValue={values.mileage} className="scroll-mt-16" {...problem('mileage')} />
           {errors.mileage && <FieldError id="mileage-error">{errors.mileage}</FieldError>}
@@ -148,7 +148,7 @@ export function BookingForm(props: BookingFormProps) {
           <Label htmlFor="note">
             Note <span className="font-normal text-ink-soft">(optional)</span>
           </Label>
-          <p id="note-hint" className="text-ink-soft">For example, what is wrong with your bicycle. At most 500 characters.</p>
+          <p id="note-hint" className="text-ink-soft">For example, what is wrong with your car. At most 500 characters.</p>
           <Textarea
             id="note"
             name="note"
