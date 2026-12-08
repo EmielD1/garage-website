@@ -21,6 +21,7 @@ const LINKS = [
   { href: '/opening-hours', label: 'Opening hours' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
+  { href: '/faq', label: 'FAQ' },
 ]
 
 const ACCOUNT_LINK = { href: '/account', label: 'My bookings' }

@@ -14,6 +14,7 @@ const LINKS = [
   { href: '/opening-hours', label: 'Opening hours' },
   { href: '/contact', label: 'Contact' },
   { href: '/privacy', label: 'Privacy' },
+  { href: '/faq', label: 'FAQ' },
 ]
 
 export function Footer() {
