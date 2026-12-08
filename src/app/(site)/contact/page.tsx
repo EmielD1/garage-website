@@ -38,6 +38,17 @@ export default async function ContactPage() {
           <dd className="min-w-0 [overflow-wrap:anywhere]">{facts.place}</dd>
         </dl>
       )}
+      {/* The map: OpenStreetMap's own embed, from openstreetmap.org (Share, then HTML). The title says
+          what the frame shows; the link below opens the same map for people who cannot use the frame. */}
+      <iframe
+        title="Map: where to find us"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=3.7260121107101445%2C51.04226073171171%2C3.728501200675965%2C51.04356432444592&layer=mapnik&marker=51.042913%2C3.727257"
+        loading="lazy"
+        className="h-80 w-full max-w-(--container-reading) rounded-frame border border-line"
+      />
+      <p>
+        <a href="https://www.openstreetmap.org/?mlat=51.042913&mlon=3.727257#map=19/51.042913/3.727257">Open the map on its own page</a>
+      </p>
     </PlainPage>
   )
 }
