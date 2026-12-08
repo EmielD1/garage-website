@@ -26,8 +26,8 @@ many people who open an event's page go on to reserve a seat (requirement R1).
 
 </td></tr></table>
 
-- **The question:** TODO: one sentence
-- **The need or requirement behind it:** TODO:
+- **The question:** Do we measure how the website is used, and which analytics tool should we use?
+- **The need or requirement behind it:** We want to understand how visitors use the website and which pages are most visited so that we can evaluate and improve the site.
 
 ## Options considered
 
@@ -45,8 +45,8 @@ opens an event's page.
 
 | Option | What it would give | What it would cost |
 | --- | --- | --- |
-| No analytics | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| No analytics | No visitor data is collected and no website usage can be measured. | No setup time and no privacy impact. |
+| Vercel Web Analytics | Page view statistics and visitor insights through Vercel. | A small setup effort and management through the Vercel dashboard. |
 
 ## The decision
 
@@ -63,10 +63,10 @@ the browser's Network tab open, and saw the request named `view` that records a 
 
 </td></tr></table>
 
-- **We chose:** TODO:
-- **What we installed, and where its settings are:** TODO:
-- **How we checked that it does what we expected:** TODO:
-- **Who took part in the decision:** TODO:
+- **We chose:** Vercel Web Analytics.
+- **What we installed, and where its settings are:** We enabled analytics by adding `NEXT_PUBLIC_ANALYTICS=vercel` in `.env.production` and enabling Analytics in the Vercel project dashboard.
+- **How we checked that it does what we expected:** We opened the live website, opened the browser developer tools (F12), selected the Network tab and reloaded the page. We confirmed that requests named `script.js` and `view` were present.
+- **Who took part in the decision:** Kobe Messiaen and Mathis Dequesne.
 
 ## Why
 
@@ -81,8 +81,8 @@ will answer our question.
 
 </td></tr></table>
 
-- **Why we chose it:** TODO: each reason with what you checked
-- **What this evidence cannot tell us:** TODO:
+- **Why we chose it:** The website is already hosted on Vercel, so no additional analytics platform is required. The starter project already supports Vercel Web Analytics through the `NEXT_PUBLIC_ANALYTICS` setting. We verified that analytics were working by observing the `script.js` and `view` requests in the browser's Network tab.
+- **What this evidence cannot tell us:** It does not show whether page views alone will provide enough information for future business decisions or advanced visitor analysis.
 
 ## Consequences
 
@@ -96,11 +96,11 @@ leave the tool, we remove the setting and switch Analytics off in Vercel.
 
 </td></tr></table>
 
-- **Its cost in money and in time:** TODO:
-- **Who maintains it:** TODO:
-- **What we give up:** TODO: what you cannot learn, and what the free plan leaves out
-- **How we could leave the tool later:** TODO:
-- **The data it collects about our users, and whether it needs a cookie banner:** TODO:
+- **Its cost in money and in time:** The current setup is free and only required a few minutes of configuration.
+- **Who maintains it:** The project team through the Vercel dashboard.
+- **What we give up:** We only receive basic analytics and page view information. More advanced analytics features are not available in this setup.
+- **How we could leave the tool later:** Remove `NEXT_PUBLIC_ANALYTICS=vercel` from the configuration and disable Analytics in the Vercel dashboard.
+- **The data it collects about our users, and whether it needs a cookie banner:** Vercel Web Analytics collects anonymous usage statistics and does not require a cookie banner. 
 
 ## Facts read on
 
@@ -115,7 +115,8 @@ limits change, so the date tells the next reader how old the facts are. Add a ro
 
 | Page | Its link | Read on |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: date |
+| Vercel Web Analytics Documentation | https://vercel.com/docs/analytics | 08 December 2026 |
+| Campus Cycle Starter Analytics Guide | https://github.com/buildingbetterwebsites/campuscycle-starter/blob/main/docs/guides/integrations.md#vercel-web-analytics | 08 December 2026 |
 
 ## Review when
 
@@ -129,4 +130,4 @@ because the free plan cannot answer that.
 
 </td></tr></table>
 
-TODO: when to review it.
+Review this decision when the team requires more detailed analytics than page views and visitor statistics provide.
