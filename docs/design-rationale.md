@@ -56,10 +56,13 @@ Contrast Checker. We chose a warm background because the library's own posters u
 | Colour (its name and value) | What it is used for |
 | --- | --- |
 | Garage orange, `--color-mint: #ff8a00` (tint `#ffd199`, wash `#fff3e5`; the variable keeps the starter's name) | The signature colour: offsets behind framed items, the current menu item, the light orange box at the top of the home page |
+| wash, '--color-mint-wash: #fff3e5' | mint wash |
+| tint, '--color-mint-tint: #ffd199' | mint tint |
 | Navy, `--color-ink: #001c54` | All text, frames and the main buttons |
 | Grey blue, `--color-ink-soft: #46597a` | Hints such as "(optional)" |
 | Link blue, `--color-link: #0d51d7` | Links and the keyboard focus ring |
 | White, `--color-canvas: #ffffff` | The page background |
+| '--color-brand' verwijst naar '--color-mint' |
 
 | Text colour | Background colour | Contrast ratio | Measured with |
 | --- | --- | --- | --- |
@@ -155,7 +158,6 @@ For a choice you kept from the starter, say why it fits your users.
 
 **Example:** Every event card starts with its date in large type, because users look for a day
 first. We kept the starter's form layout, because most of our users reserve on a phone.
-
 </td></tr></table>
 
 - **What differs from the starter:** The signature colour is garage orange (#ff8a00) instead of the starter's mint, so the top of the home page, the offsets behind framed items and the current menu item are orange. The header shows a car instead of a bicycle. All words speak of a garage, services and cars, and each service shows its price and the car types it is for.
