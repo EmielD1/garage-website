@@ -121,5 +121,4 @@ because of it. One or two rows are enough.
 
 | Not tested | What could go wrong because of it |
 | --- | --- |
-| A screen reader on a physical smartphone | Users who rely on a screen reader may have difficulty understanding the booking form or navigating between services. |
 | Other browsers, physical mobile devices and slower network connections | The website may behave differently on other devices or browsers, and pages or booking confirmations may take longer to load on a slower connection. |
