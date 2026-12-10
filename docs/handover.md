@@ -118,9 +118,8 @@ before an event, do the reservation task yourself on the live site.
 
 </td></tr></table>
 
-- The number of successful appointment bookings, checked in /admin under Bookings every week. If a customer cannot complete a booking, investigate and fix the booking process.
-- The number of reported website errors, checked in Vercel every week. If an error affects the booking form or important pages, investigate and fix it.
-
+- **Successful bookings:** We check the bookings in /admin under Bookings every week. If one customer reports that a booking cannot be completed, the team investigates the problem.
+- **Website errors:** We check reported website errors in Vercel every week. If one error affects an important page or the booking process, the team investigates and fixes it.
 How to run, change and deploy the site safely:
 
 <table width="100%"><tr></tr><tr><td>
