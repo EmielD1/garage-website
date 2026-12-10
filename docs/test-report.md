@@ -75,7 +75,6 @@ further finding.
 In the second round, add a line that starts with **Retest:** and gives the date, who tried the same
 task again, and what happened.
 
-- **Retest:** On 10 December 2026, another family member who had never used our website before completed the same primary task. He successfully booked an appointment using only the keyboard. The booking was completed after the changes made in pull request #14.
 
 **Example:** "Places" was unclear. Fixed in pull request #21: each event now says "3 seats left, one
 per person". Retest on 13 May 2026 with a second fellow learner: he reserved two seats for himself
@@ -87,7 +86,7 @@ and a child without asking.
 - **Fixed or not fixed:** Fixed, because the field is in the booking form of our primary task and the change is small.
 - **What we changed:** The label "Mileage of your car in km" now says "How many kilometres has your car driven? (optional, you see it on the dashboard)".
 - **Pull request:** #14
-
+**Retest:** On 10 December 2026, another family member who had never used our website before repeated the same booking task after the change in PR #14. He successfully completed the booking without help and used only the keyboard. The new mileage label made the purpose of the field clearer.
 
 ## The release check
 
