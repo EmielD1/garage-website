@@ -112,7 +112,6 @@ limits change, so the date tells the next reader how old the facts are. Add a ro
 **Example:** Vercel's pricing page for Web Analytics, with its link, read on 20 April 2026.
 
 </td></tr></table>
-
 | Page | Its link | Read on |
 | --- | --- | --- |
 | Vercel Web Analytics Documentation | https://vercel.com/docs/analytics | 08 December 2026 |
