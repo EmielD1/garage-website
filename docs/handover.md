@@ -104,7 +104,7 @@ Test it before the library announces the site.
 2. Cross-browser and device testing: The website has not yet been tested on different browsers, physical mobile devices and slower network connections. This could lead to unexpected problems for some visitors.
 
 - **What does not work yet, or could break:** No major problems were found during the latest tests. However, screen reader accessibility and compatibility with other browsers and devices have not been fully tested.
-- **What to do about it:** est the website using a screen reader on a physical smartphone. Also test the main pages and booking functionality on different browsers, devices and slower network connections. Fix any problems that are discovered.
+- **What to do about it:** Test the website using a screen reader on a physical smartphone. Also test the main pages and booking functionality on different browsers, devices and slower network connections. Fix any problems that are discovered.
 
 ## How you will know it works
 
