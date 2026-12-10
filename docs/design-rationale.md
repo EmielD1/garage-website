@@ -36,7 +36,7 @@ on the event's page, under the seats left, so that the user sees both at once.
 
 </td></tr></table>
 
-- **Our sketches:** ![Service page sketched at phone width](sketch-service-phone.png) ![Home page sketched at phone width](home-phone-sketch.png)
+- **Our sketches:** ![Service page sketched at phone width](sketch-service-phone.png) ![Home page sketched at phone width](57c73ee5-fce4-4681-99f5-6201acb55d3c.webp)
 - **What we changed between them:** These two wireframes were drawn with AI after the page was built; we did not sketch before building. Between phone and laptop, the "At a glance" box with the price moves: on a phone it comes first, above "About this service", and on a laptop it stays on the right, next to the booking form.
 
 ## Palette and type
