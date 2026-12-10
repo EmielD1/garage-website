@@ -116,7 +116,7 @@ limits change, so the date tells the next reader how old the facts are. Add a ro
 | Page | Its link | Read on |
 | --- | --- | --- |
 | Vercel Web Analytics Documentation | https://vercel.com/docs/analytics | 08 December 2026 |
-| Campus Cycle Starter Analytics Guide | https://github.com/buildingbetterwebsites/campuscycle-starter/blob/main/docs/guides/integrations.md#vercel-web-analytics | 08 December 2026 |
+
 
 ## Review when
 
