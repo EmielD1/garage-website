@@ -75,6 +75,8 @@ further finding.
 In the second round, add a line that starts with **Retest:** and gives the date, who tried the same
 task again, and what happened.
 
+- **Retest:** On 10 December 2026, another family member who had never used our website before completed the same primary task. He successfully booked an appointment using only the keyboard. The booking was completed after the changes made in pull request #14.
+
 **Example:** "Places" was unclear. Fixed in pull request #21: each event now says "3 seats left, one
 per person". Retest on 13 May 2026 with a second fellow learner: he reserved two seats for himself
 and a child without asking.
@@ -102,9 +104,9 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 
 </td></tr></table>
 
-- **Device and browser:** Not run yet
-- **What we found with the keyboard only, and at phone width:** Not run yet
-- **Our decision:** Not run yet
+- **Device and browser:** MacBook Air with Google Chrome, connected to home Wi-Fi. The tests were carried out on the live website (garage-website-seven.vercel.app) on 10 December 2026.
+- **What we found with the keyboard only, and at phone width:** Both tasks were completed successfully using only the keyboard. Using the Tab and arrow keys, we could easily navigate through the website and complete the booking form. We could also filter by car type and find the relevant repair services. Both tasks were then completed successfully at a viewport width of 390 px. All tested content stayed within the screen boundaries.
+- **Our decision:** Release with a named follow-up: test both tasks on a physical smartphone using a screen reader. Both tasks passed the keyboard-only and phone-width tests, and the primary task was successfully completed by a new user after the repair from hand-in 2.
 
 ## Not tested yet
 
@@ -119,5 +121,5 @@ because of it. One or two rows are enough.
 
 | Not tested | What could go wrong because of it |
 | --- | --- |
-| The second task: finding the services for your car | We do not know yet whether people understand the car types and find the right service. |
-| The keyboard only, and phone width | A user without a mouse or on a small screen may not reach the booking button. |
+| A screen reader on a physical smartphone | Users who rely on a screen reader may have difficulty understanding the booking form or navigating between services. |
+| Other browsers, physical mobile devices and slower network connections | The website may behave differently on other devices or browsers, and pages or booking confirmations may take longer to load on a slower connection. |
