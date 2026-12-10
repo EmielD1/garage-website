@@ -117,9 +117,8 @@ where it is read, and the number that would make the owner act. Write that numbe
 before an event, do the reservation task yourself on the live site.
 
 </td></tr></table>
-
-- **Successful bookings:** We check the bookings in /admin under Bookings every week. If one customer reports that a booking cannot be completed, the team investigates the problem.
-- **Website errors:** We check reported website errors in Vercel every week. If one error affects an important page or the booking process, the team investigates and fixes it.
+- **Successful bookings:** We check the number of bookings in /admin under Bookings every week. If 1 customer reports that a booking cannot be completed, the team investigates the problem.
+- **Website errors:** We check the number of reported website errors in Vercel every week. If 1 error affects an important page or the booking process, the team investigates and fixes it.
 How to run, change and deploy the site safely:
 
 <table width="100%"><tr></tr><tr><td>
