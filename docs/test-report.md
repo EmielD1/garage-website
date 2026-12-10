@@ -86,7 +86,7 @@ and a child without asking.
 - **Fixed or not fixed:** Fixed, because the field is in the booking form of our primary task and the change is small.
 - **What we changed:** The label "Mileage of your car in km" now says "How many kilometres has your car driven? (optional, you see it on the dashboard)".
 - **Pull request:** #14
-**Retest:** On 10 December 2026, another family member who had never used our website before repeated the same booking task after the change in PR #14. He successfully completed the booking without help and used only the keyboard. The new mileage label made the purpose of the field clearer.
+- **Retest:** On 10 December 2026, another family member who had never used our website before repeated the same booking task after the change in PR #14. He successfully booked an appointment using only the keyboard.
 
 ## The release check
 
@@ -105,8 +105,7 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 
 - **Device and browser:** MacBook Air with Google Chrome, connected to home Wi-Fi. The tests were carried out on the live website (garage-website-seven.vercel.app) on 10 December 2026.
 - **What we found with the keyboard only, and at phone width:** Both tasks were completed successfully using only the keyboard. Using the Tab and arrow keys, we could easily navigate through the website and complete the booking form. We could also filter by car type and find the relevant repair services. Both tasks were then completed successfully at a viewport width of 390 px. All tested content stayed within the screen boundaries.
-- **Our decision:** Release with a named follow-up: test both tasks on a physical smartphone using a screen reader. Both tasks passed the keyboard-only and phone-width tests, and the primary task was successfully completed by a new user after the repair from hand-in 2.
-
+- **Our decision:** Release with a named follow-up: test both tasks on a physical smartphone using a screen reader. Both tasks passed the keyboard-only and phone-width tests.
 ## Not tested yet
 
 <table width="100%"><tr></tr><tr><td>
