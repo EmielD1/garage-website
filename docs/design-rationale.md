@@ -91,7 +91,10 @@ laptop, the cards are three in a row and the filters stay visible on the left.
 | --- | --- | --- |
 | A service's page | One column: the title, then "At a glance" with the price, then "About this service" with the car types, then the booking form. | "About this service" and the booking form on the left; "At a glance" with the price stays on the right. |
 | A car type's page | One column: the title, the description and the list of services. | The same single column, with more space on the left and right. |
-
+| Home | The page shows an introduction, a main image, a featured service and additional information, arranged vertically. | The same sections are displayed with more horizontal space. |
+| Services | The introduction, car type filter and service list are arranged vertically. | The filter and service list use the wider page layout. |
+| Opening hours | The opening hours and additional information are displayed in a single vertical column. | The information is displayed in a wider layout. |
+| FAQ | The questions and answers are displayed one below another. | The questions and answers are displayed in a wider layout. |
 ## The principles we applied
 
 <table width="100%"><tr></tr><tr><td>
