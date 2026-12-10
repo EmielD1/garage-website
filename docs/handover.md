@@ -28,13 +28,13 @@ repository must be transferred to the library before that member leaves.
 
 </td></tr></table>
 
-- **Live site:** TODO: its address
-- **Repository:** TODO: its address
-- **Admin screen:** TODO: its address
+- **Live site:** (https://garage-website-seven.vercel.app/)
+- **Repository:** (https://github.com/EmielD1/garage-website)
+- **Admin screen:** https://garage-website-seven.vercel.app/admin/login
 
 | Service | What it holds | Owner (account name, not the password) |
 | --- | --- | --- |
-| GitHub | the code | TODO: |
+| GitHub | the code | EmielD1 |
 | Vercel | the live site and its settings | TODO: |
 | Neon | the database (connected through Vercel) | TODO: |
 | Vercel Blob | the images | TODO: |
@@ -63,12 +63,12 @@ without help.
 
 | Responsibility | Owner (a role) | Who can log in | Last tested |
 | --- | --- | --- | --- |
-| Content | TODO: | TODO: | TODO: |
-| Access | TODO: | TODO: | TODO: |
-| Updates | TODO: | TODO: | TODO: |
-| Monitoring | TODO: | TODO: | TODO: |
-| Backup and restore | TODO: | TODO: | TODO: |
-| Ownership | TODO: | TODO: | TODO: |
+| Content | Content manager | Team members with admin access via /admin | 	10 December 2026 |
+| Access | 	Project administrator | Team member with access to the admin system | 	never |
+| Updates | 	Development team | 	Team members with GitHub and Vercel access | 	10 December 2026 |
+| Monitoring | 	Project administrator | Team members with Vercel access | 	never |
+| Backup and restore | Database administrator | Team member with Neon access | 	never |
+| Ownership | 	Project owner | 	Team members with the required GitHub, Vercel and Neon permissions | 	never |
 
 <table width="100%"><tr></tr><tr><td>
 
@@ -80,9 +80,9 @@ developer.
 
 </td></tr></table>
 
-- **Who edits which content in `/admin`:** TODO:
-- **How a new editor gets an account:** TODO:
-- **What needs a developer:** TODO:
+- **Who edits which content in `/admin`:** The project team manages the website content through /admin. This includes service information, car types, prices and other website content.
+- **How a new editor gets an account:** A new editor must be given an account by the project administrator, who manages access to the admin environment.
+- **What needs a developer:** Changes to the website's code, database structure, booking functionality, new features and page layouts require a developer.
 
 ## Left out, and in which order
 
@@ -100,11 +100,11 @@ Test it before the library announces the site.
 
 </td></tr></table>
 
-1. TODO: the first thing to build next, and what users lose without it
-2. TODO: the next one, and what users lose without it
+1. Screen reader accessibility testing: The website still needs to be tested with a screen reader on a physical smartphone. Without this, visitors who rely on screen readers may experience difficulties navigating the website or completing a booking.
+2. Cross-browser and device testing: The website has not yet been tested on different browsers, physical mobile devices and slower network connections. This could lead to unexpected problems for some visitors.
 
-- **What does not work yet, or could break:** TODO:
-- **What to do about it:** TODO:
+- **What does not work yet, or could break:** No major problems were found during the latest tests. However, screen reader accessibility and compatibility with other browsers and devices have not been fully tested.
+- **What to do about it:** est the website using a screen reader on a physical smartphone. Also test the main pages and booking functionality on different browsers, devices and slower network connections. Fix any problems that are discovered.
 
 ## How you will know it works
 
@@ -118,8 +118,8 @@ before an event, do the reservation task yourself on the live site.
 
 </td></tr></table>
 
-- TODO: what is counted, where it is read, and the number that makes the owner act
-- TODO: a second measure, in the same way
+- The number of successful appointment bookings, checked in /admin under Bookings every week. If a customer cannot complete a booking, investigate and fix the booking process.
+- The number of reported website errors, checked in Vercel every week. If an error affects the booking form or important pages, investigate and fix it.
 
 How to run, change and deploy the site safely:
 
@@ -136,7 +136,7 @@ member has tried it on the preview.
 </td></tr></table>
 
 - On your own computer: `docs/guides/local-setup.md`.
-- TODO: anything your project does differently, or write "Nothing different".
+- Nothing different.
 - A change reaches the live site through `main`. Never use Vercel's "Promote to Production": use
   Redeploy, and check that the build log shows `MIGRATIONS: verified committed migrations`.
 - **How a change goes live:** A change to the code goes live through a branch and a pull request
@@ -145,4 +145,4 @@ member has tried it on the preview.
 - **How we go back:** To go back to the version before, use **Revert** on the merged pull request on
   GitHub. It opens a new pull request that undoes the change: merge it like any other, so that its
   build runs. A revert leaves the database as it is: a migration that has already run stays.
-- TODO: keep the steps "How a change goes live" and "How we go back" or change them, then delete this line.
+
