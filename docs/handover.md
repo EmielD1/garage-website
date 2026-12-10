@@ -35,9 +35,9 @@ repository must be transferred to the library before that member leaves.
 | Service | What it holds | Owner (account name, not the password) |
 | --- | --- | --- |
 | GitHub | the code | EmielD1 |
-| Vercel | the live site and its settings | TODO: |
-| Neon | the database (connected through Vercel) | TODO: |
-| Vercel Blob | the images | TODO: |
+| Vercel | the live site and its settings | emield1 |
+| Neon | the database (connected through Vercel) | emield1 |
+| Vercel Blob | the images | emield1 |
 
 <table width="100%"><tr></tr><tr><td>
 
