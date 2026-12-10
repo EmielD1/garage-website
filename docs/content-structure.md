@@ -129,9 +129,8 @@ users use, and give your reason where a choice was not obvious.
 
 </td></tr></table>
 
-- **The words in our main menu:** "Home", "Services", "About", "Contact"
-- **Why users will understand these words:** Car owners know these words from other garage sites, such as the two in our brief. We chose "Services" because customers look for what the garage can do for their car.
-
+- **The words in our main menu:** "Home", "Services", "Opening hours", "About", "Contact", "FAQ".
+- **Why users will understand these words:** Car owners know these words from other garage websites. We chose "Services" because customers look for what the garage can do for their car. "Opening hours" and "FAQ" clearly describe the information visitors can find on these pages.
 ## Each user task, step by step
 
 <table width="100%"><tr></tr><tr><td>
