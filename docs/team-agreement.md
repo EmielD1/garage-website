@@ -66,7 +66,7 @@ chat.
 </td></tr></table>
 
 - **Where we talk:**  We use Microsoft Teams for project-related communication and sharing important information. WhatsApp is used for quick messages.
-- **How quickly we answer a teammate:** As fast as possible
+- **How quickly we answer a teammate:** We answer messages within one working day.
 - **When and how long we meet:** Every saturday from 9am-11am
 - **Where we write down what we agreed:** We write down important agreements and decisions in Microsoft Teams so everyone can find them.
 
