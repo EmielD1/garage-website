@@ -87,7 +87,7 @@ and a child without asking.
 - **Fixed or not fixed:** Fixed, because the field is in the booking form of our primary task and the change is small.
 - **What we changed:** The label "Mileage of your car in km" now says "How many kilometres has your car driven? (optional, you see it on the dashboard)".
 - **Pull request:** #14
-- **Retest:** Planned before the final hand-in.
+
 
 ## The release check
 
