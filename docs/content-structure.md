@@ -102,12 +102,14 @@ event's page (`/events/<slug>`), which shows the seats left and the reservation 
 
 | Page | Address | Its job | Leads to |
 | --- | --- | --- | --- |
-| Home | / | Introduces the garage and leads to the services | Services, About, Contact |
-| Services | /services | Lists every service with a link to book it | Each service's page |
-| A service's page | /services/<slug> | Shows the price, the car types and the booking form | Each car type's page, the confirmation page |
-| A car type's page | /car-types/<slug> | Lists every service for that car type | Each service's page |
-| About | /about | Tells who runs the garage | Home |
-| Contact | /contact | Tells how to reach the garage | Home |
+| Home              | /                 | Introduces the garage and leads to the services     | Services, About, Contact                    |
+| Services          | /services         | Lists every service with a link to book it          | Each service's page                         |
+| A service's page  | /services/<slug>  | Shows the price, the car types and the booking form | Each car type's page, the confirmation page |
+| A car type's page | /car-types/<slug> | Lists every service for that car type               | Each service's page                         |
+| Opening hours     | /opening-hours    | Shows the garage's opening hours                    | Contact                                     |
+| About             | /about            | Tells who runs the garage                           | Home                                        |
+| Contact           | /contact          | Tells how to reach the garage                       | Home                                        |
+| FAQ               | /faq              | Answers frequently asked questions                  | Services, Contact                           |
 
 | Page that does not count | Address |
 | --- | --- |
